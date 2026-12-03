@@ -1,0 +1,8 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780130146595",
+    "9780137483105"
+  ],
+  "evidence": "Inconclusive: no Kindle listing (US or UK) for Yourdon's Death March was found, but the three Amazon pages tried returned HTTP 503 and Goodreads came back empty. A search summary said Amazon's Yourdon results page (https://www.amazon.com/Books-Edward-Yourdon/s?rh=n%3A283155%2Cp_27%3AEdward%2BYourdon) mentions Kindle Edition among formats, not tied to this title; the 2nd edition is digital on O'Reilly (https://oreilly.com/library/view/death-march-second/013143635X), and a library catalog record reportedly describes a 2003 Pearson eBook, neither of which establishes a Kindle or UK-only edition. Print ISBNs came from search results (9780130146595: https://informit.com/store/death-march-9780130146595) and the ThriftBooks page (9780137483105, April 1997 hardcover: https://www.thriftbooks.com/w/death-march_edward-yourdon/348225/)."
+}

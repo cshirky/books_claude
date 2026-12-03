@@ -1,0 +1,19 @@
+{
+  "chapters": [
+    "Women in engineering",
+    "Beyond engineering",
+    "Ananses web"
+  ],
+  "complete": false,
+  "how": "read on fetched page",
+  "edition": "Intermediate Technology Publications, 1995 paperback (ISBN 9781853393167); Google Books record id s7kwAQAAIAAJ (127 pp.)",
+  "sources": [
+    "https://books.google.com/books/about/The_Survival_of_the_Fitter.html?id=s7kwAQAAIAAJ",
+    "https://practicalactionpublishing.com/book/2108/the-survival-of-the-fitter",
+    "https://openlibrary.org/isbn/9781853393167.json",
+    "https://www.barnesandnoble.com/w/the-survival-of-the-fitter-john-powell/1101972904",
+    "http://johnpowell-booksonghana.blogspot.com/"
+  ],
+  "missing": "All chapters before p. 72, and any chapters after \"Ananses web\" (p. 114) if there are any",
+  "notes": "I re-read all three titles on the Google Books page (pp. 72, 89, 114). The publisher page (book/2108) has this book's title and ISBNs, but its contents list (prefaces, Historical background, Intermediate Technology Transfer Unit, ITTU services and staffing, Client selection and development, The future, Appendix ending at p. 54) reads like an ITTU operations manual. It doesn't fit with the Google Books chapters, so I left it out again. Google Books 'common terms' name people the book covers (Francis Acquah, Frank Awuah, Isaac Anfom, Joseph Kwaako, Kofi Asiamah, Kwesi Addai, Timothy Atanga); these are not chapter titles. Google's search-inside view and its API were blocked (captcha / 429). eBay and TG Jones refused the fetch (403); Goodreads and CiNii returned empty pages. Open Library has no contents (OCLC 34611611, 128 pp.). Internet Archive has no copy."
+}

@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780759106666"
+  ],
+  "evidence": "No Kindle listing was found, but this is inconclusive: the Amazon.com product page returned 503 and bloomsbury.com could not be fetched; the only B-ASINs seen (B013IL68GC \"Unknown Binding\" and B01FEK68XI \"Paperback\", https://www.goodreads.com/work/editions/113568-why-would-anyone-believe-in-god-cognitive-science-of-religion-series) are not Kindle listings, so they are excluded from kindle_asins. Search results summarizing Google Books (https://books.google.com/books/about/Why_Would_Anyone_Believe_in_God.html?id=m3ft0QEACAAJ, not opened) give ISBN 9798216409243 and a DOI 10.5040/9798216409243, which suggests (unconfirmed) a Bloomsbury digital edition that may be institutional only; nothing seen indicates a UK/non-US-only ebook."
+}

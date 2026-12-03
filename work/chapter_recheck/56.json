@@ -1,0 +1,14 @@
+{
+  "chapters": [],
+  "complete": false,
+  "how": "none",
+  "edition": "Work Foundation / iSociety report, London, 2003 (launched May 2003; the Cambridge Social Policy Digest dates it Dec 2003). One catalog record gives 64 pages, and a Scribd upload thought to be the same report has 68 pages.",
+  "sources": [
+    "https://spd.cambridge.org/action/digest@type=old&category=Voluntary activity and civil society&topic=Social capital&year=2003.html",
+    "https://spiked-online.com/2003/06/17/computing-communities",
+    "https://www.scribd.com/document/7162708/You-Dont-Know-Me",
+    "https://www.google.com/books/feeds/volumes?q=isbn:1843730103"
+  ],
+  "missing": "The whole table of contents. I found no chapter or section titles in any source.",
+  "notes": "No chapter titles found. Here is what I checked:\n- Two cited PDF addresses for the report: theworkfoundation.com/pdf/1843730103.pdf and theworkfoundation.com/Assets/PDFs/you_dontknowme.pdf. The second was cited by Crang et al. in 2007. Both failed to fetch with a certificate error.\n- The Work Foundation's report page (research/isociety/social_capital_main.jsp), which seems to have linked to separate PDFs. It failed the same way.\n- The Wayback Machine, which this tool can't fetch from.\n- The pascalobservatory pages, which returned 404.\n- A Scribd upload, \"You Dont Know Me\", 68 pages, described as the Work Foundation report on social capital. Only its description was visible, not the document text.\n- Google Books feed for ISBN 1843730103: gives the title \"You Don't Know Me, But ...\", William Davies, Work Foundation, iSociety, 2003, 64 pages, and no contents. This catalog record backs up the ISBN taken from the PDF filename.\n- Open Library: 404 for the ISBN.\n- Searches for reviews or summaries: none gave a section breakdown.\nIf you can open the archived PDF in a browser through the Wayback Machine, that is the most likely way to get the contents."
+}

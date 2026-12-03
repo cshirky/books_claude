@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# cover photos downloaded from Drive; re-created by book_covers.py
+work/images/
+# point-in-time backups; git history replaces them
+work/*.before_*.csv
+work/*.after_*.csv
+work/*.run_complete.csv
+.env
+work/book_covers.before_*.py

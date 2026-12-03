@@ -1,0 +1,13 @@
+{
+  "kindle_asins": [
+    "B0000CLW5Q",
+    "B0007FX2X0",
+    "B01FIZF66O",
+    "B00853BITQ"
+  ],
+  "print_isbns": [
+    "9789688530283",
+    "9780029072905"
+  ],
+  "evidence": "No Kindle edition found, US or UK: two searches surfaced only print listings, so all the B-ASINs given are PRINT, not Kindle (B0000CLW5Q https://www.amazon.com/nerves-government-political-communication-control/dp/B0000CLW5Q; B0007FX2X0 on amazon.co.uk; B01FIZF66O; B00853BITQ is the 1985 Spanish edition, ISBN 9789688530283). Absence is not confirmed: the one Amazon product page tried (https://www.amazon.com/dp/0029072808) returned 503, and the other listings were seen only in search results."
+}

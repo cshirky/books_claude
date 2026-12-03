@@ -1,0 +1,28 @@
+{
+  "found": true,
+  "title": "Six Degrees: The Science of a Connected Age",
+  "author": "Duncan J. Watts",
+  "isbn13": "9780393041422",
+  "isbn_source_url": "https://www.schweitzer-online.de/en/buch/Watts/Six-Degrees/9780393041422/A28368264/",
+  "kindle_asin": "",
+  "chapters": [
+    "Preface",
+    "The Connected Age",
+    "The Origins of a \"New\" Science",
+    "Small Worlds",
+    "Beyond the Small World",
+    "Search in Networks",
+    "Epidemics and Failures",
+    "Decisions, Delusions, and the Madness of Crowds",
+    "Thresholds, Cascades, and Predictability",
+    "Innovation, Adaptation, and Recovery",
+    "The End of the Beginning",
+    "Further Reading",
+    "Bibliography",
+    "Index"
+  ],
+  "chapters_source_url": "https://cincinnatistate.ecampus.com/six-degrees-science-connected-age-watts/bk/9780393041422",
+  "chapters_complete": true,
+  "overview": "Watts introduces general readers to network science, building on research into small-world networks and telling the story of the researchers who developed the field. The book covers scale-free networks, searching, epidemics, network failures, collective decision-making, thresholds and organizational innovation. Its cases include North American blackouts, computer viruses, economic bubbles, corporate boards and Toyota's 1997 Aisin crisis.",
+  "notes": "Edition assumed to be the Norton 2003 hardcover; no publisher was readable on the cover. The chapter list comes from a library catalog contents note quoted in a search summary that did not say which record it came from; the cited record is the likeliest source, but it returned 403, so the list was not checked directly. Title capitalization is normalized. Front and back matter (e.g. preface) may be missing. No Norton Kindle ASIN seen; Goodreads lists B00MPMWPSG for the UK Vintage edition with a different subtitle."
+}

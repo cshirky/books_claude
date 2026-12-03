@@ -1,0 +1,9 @@
+{
+  "kindle_asins": [
+    "B008UYO2G6"
+  ],
+  "print_isbns": [
+    "9780262072458"
+  ],
+  "evidence": "No Kindle listing (US or UK) surfaced in search: B008UYO2G6 is an Amazon.com listing labelled \"Unknown Binding\", apparently print and not a confirmed Kindle edition (https://www.amazon.com/Lisa-Gitelman-Media-1740-1915-first/dp/B008UYO2G6). An MIT Press/EBSCO library ebook exists (ISBN 9780262273909, per search results from BookWire and UMSL), but absence of Kindle is unconfirmed because direct fetches of Amazon, MIT Press, LibraryThing and BookWire failed and the Goodreads fetch came back empty, so all of this rests on search results only."
+}

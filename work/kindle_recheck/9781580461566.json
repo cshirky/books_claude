@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9781580461085"
+  ],
+  "evidence": "No Kindle or other ebook edition (US, UK or elsewhere) was found: Goodreads (https://www.goodreads.com/work/editions/2414168-handbook-of-self-determination-research) labels none of its 6 editions Kindle/ebook, and search results for Amazon.de and Amazon.fr showed only the paperback, but this is not conclusive because the Amazon.com page (503) and Boydell & Brewer page (403) could not be read. Goodreads does show B-prefixed ASINs B01N7M4WK1, B004Q5TE3E, B009QTL9UG and B00Y2S28SI, omitted from kindle_asins because they are listed as paperback or unknown binding and look like third-party print listings."
+}

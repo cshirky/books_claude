@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "Modern French Theatre: The Avant-Garde, Dada, and Surrealism: An Anthology of Plays",
+  "author": "Michael Benedikt (ed.); George E. Wellwarth (ed.)",
+  "isbn13": "9780525471769",
+  "isbn_source_url": "https://openlibrary.org/works/OL6322293W/editions.json",
+  "kindle_asin": "",
+  "chapters": [
+    "King Ubu (1896) / Alfred Jarry",
+    "The Breasts of Tiresias (1917) / Guillaume Apollinaire",
+    "The Wedding on the Eiffel Tower (1921) / Jean Cocteau",
+    "The Pelicans (1921) / Raymond Radiguet",
+    "The Gas Heart (1920) / Tristan Tzara",
+    "If You Please (1920) / André Breton and Philippe Soupault",
+    "The Mirror-Wardrobe One Fine Evening (1923) / Louis Aragon",
+    "A Circus Story (1922) / Armand Salacrou",
+    "En Gggarrrde! (1924) / René Daumal",
+    "The Odyssey of Ulysses the Palmiped (1924) / Roger Gilbert-Lecomte",
+    "Jet of Blood (1925) / Antonin Artaud",
+    "The Mysteries of Love (1924) / Roger Vitrac",
+    "Humulus the Mute (1929) / Jean Anouilh and Jean Aurenche",
+    "La Place de l'Étoile (1944) / Robert Desnos",
+    "One War for Another (1951) / Jean Tardieu",
+    "Architruc (1961) / Robert Pinget",
+    "The Painting (1954) / Eugène Ionesco"
+  ],
+  "chapters_source_url": "https://openlibrary.org/works/OL6322293W/editions.json",
+  "chapters_complete": true,
+  "overview": "An anthology of seventeen French avant-garde plays, translated into English and spanning 1896 to 1961. It runs from Jarry's King Ubu and Apollinaire through Dada and Surrealist works by Tzara, Breton and Soupault, Aragon, Artaud and Vitrac, to postwar pieces by Tardieu, Pinget and Ionesco. Together the selections offer a broad view of the experimental works that shaped modern French theater.",
+  "notes": "Benedikt and Wellwarth are also the translators. ISBN is the Dutton/Plume paperback (listed 1966; first published 1964). D 176 matches the 47176 in the ISBN, but the $4.95 printing was not separately identified and may be a later one. The contents come from a catalog record listing all the plays; any introduction or other front matter is not listed there. Capitalization, accents and the typos \"Eifel\" and \"letoile\" were normalized. Faber's UK edition is titled Modern French Plays: An Anthology from Jarry to Ionesco."
+}

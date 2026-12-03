@@ -1,0 +1,42 @@
+{
+  "chapters": [
+    "The Eye of Power",
+    "Robert Wilson Interview",
+    "A Schizo and the Institution (a non-story)",
+    "We All Can't Die in Bed",
+    "Teenage Lobotomy",
+    "The Boston Declaration on Psychiatric Oppression",
+    "The Limits of Control",
+    "Full Stop for an Infernal Planet or The Schizophrenic Sensorial Epileptic and Foreign Languages",
+    "Media Rex",
+    "Breaking Men's Minds",
+    "Love Tapes",
+    "Antidisestablishment Totalitarism",
+    "Violence to the Brain",
+    "The Invention of Non-Psychiatry",
+    "Vicki",
+    "Grasping at Emptiness",
+    "The Hard Machine Savages",
+    "The Argentine 'Model'",
+    "The Persian Poem",
+    "14 Things I Tell Myself When I Fall into the Trap of Making the Writing Imitate \"Experience\"",
+    "To-Ana-No-Ye (Anorexia Nervosa)",
+    "Boy with Stick",
+    "Armed Anti-Imperialist Struggle"
+  ],
+  "complete": false,
+  "how": "search-result text only",
+  "edition": "Original journal issue: Semiotext(e) Vol. III, No. 2 (\"Issue 8\"), New York: Semiotext(e), 1978, about 221 pp. (dokumen.pub says 223). A facsimile is included in the 2014 two-volume set Schizo-Culture (ISBN 9781584351245), which is a different publication.",
+  "sources": [
+    "https://dokumen.pub/schizo-culture-volume-3-number-2.html",
+    "https://monoskop.org/images/f/f9/Semiotexte_Vol_3_No_2_Schizo-Culture.pdf",
+    "https://findingaids.library.nyu.edu/fales/mss_221/contents/aspace_ref1566/",
+    "https://www.artforum.com/columns/semiotextes-schizo-culture-219714/",
+    "https://www.outskirtsofthecity.com/2022/03/semiotexte-volume-3-number-2-schizo.html",
+    "https://ci.nii.ac.jp/ncid/BB17729280",
+    "https://openlibrary.org/works/OL21027081W/Schizo-culture",
+    "https://www.semiotexte.com/schizoculture"
+  ],
+  "missing": "The list is almost certainly incomplete. The NYU archive files issue texts under Barrat, Cage, Ginsberg, Philip Glass, Guattari, Kenneth King and Jack Smith, plus visuals by Arbus and Knowles. Descriptions also mention texts by Deleuze, Laing and Lyotard, a Bronx girls'-gang interview, and an Eddie Griffin piece on prison behaviour modification. None of these titles appear in the list. The order of items and the full Wolfson title are unconfirmed.",
+  "notes": "I never read a contents page. dokumen.pub returned 502 errors on all four tries. Monoskop (log, wiki page and PDF), WorldCat and artmetropole returned 403. Artforum redirected to a paywall, which I did not follow. The UAL thesis PDF was too large to fetch. Search summaries attributed 15 of the current titles to the dokumen.pub/catalogue listing: The Eye of Power, Robert Wilson interview, Teenage Lobotomy, The Limits of Control, the Wolfson piece (only as \"Epileptic and Foreign Languages\"), Media Rex, Love Tapes, Violence to the Brain, The Invention of Non-Psychiatry, Grasping at Emptiness, The Hard Machine Savages, The Argentine 'Model', The Persian Poem, 14 Things..., and Boy with Stick. Most of these were in my queries, so they are not strictly confirmed. I did not re-read these eight: A Schizo and the Institution, We All Can't Die in Bed, Boston Declaration, Breaking Men's Minds, Antidisestablishment Totalitarism, Vicki, To-Ana-No-Ye, Armed Anti-Imperialist Struggle. I kept the current list unchanged. About 24 tool calls."
+}

@@ -1,0 +1,28 @@
+{
+  "chapters": [
+    "List of Illustrations",
+    "Preface",
+    "Introduction",
+    "Printing in its Contexts",
+    "The Media and the Public Sphere in Early Modern Europe",
+    "Technologies and Revolutions",
+    "New Processes and Patterns",
+    "Information, Education, Entertainment",
+    "Media Convergences",
+    "In and Out of Cyberspace",
+    "Chronology",
+    "Further Reading",
+    "Index"
+  ],
+  "complete": true,
+  "how": "mixed",
+  "edition": "3rd edition, Polity (Cambridge/Malden MA), 2009. Paperback ISBN 9780745644950; Google Books ID ouBxwQElvVQC, 355 pp. The 2020 4th edition (ISBN 9781509533718 / 9781509533725, Kindle B087P476FJ) is a different book with an extra chapter and should not be mixed with this one.",
+  "sources": [
+    "https://books.google.com/books?id=ouBxwQElvVQC",
+    "https://www.google.com/books/feeds/volumes?q=isbn:9780745644950",
+    "https://catalog.nypl.org/search/i9780745644950",
+    "https://www.powells.com/book/a-social-history-of-the-media-9780745644943"
+  ],
+  "missing": "The two front-matter items, List of Illustrations and Preface, come from search-result summaries only. I did not see them on a fetched page.",
+  "notes": "I read the Google Books page for ID ouBxwQElvVQC, which matched ISBN 9780745644950 through the Google Books feed. Its Contents section lists, in this order: Introduction (p. 1), Printing in its Contexts (p. 13), The Media and the Public Sphere in Early Modern Europe (p. 61), Technologies and Revolutions (p. 91), New Processes and Patterns (p. 121), Information Education Entertainment (p. 179), Media Convergences (p. 237), In and Out of Cyberspace (p. 275), Chronology (p. 303), Further Reading (p. 315), Index (p. 331). This confirms chapter 2, 'Printing in its Contexts', for the 3rd edition. Earlier it had been left out because it was only seen on a 4th-edition page. Google Books showed chapter 6 without commas. I kept the commas, 'Information, Education, Entertainment', because the NYPL catalog summary and the Lehmanns listing both print it that way. I re-read every chapter title from the current list on the Google Books page. List of Illustrations and Preface come from search summaries of the Powell's hardcover listing (9780745644943). Those fetches were blocked: Powell's, Lehmanns and TAMU returned 403, Masaryk University redirected, the Costa Rica regional catalog had a certificate error, ECU returned 503, and Awesome Books timed out. I did not try to get around any of them. I used about 11 tool calls."
+}

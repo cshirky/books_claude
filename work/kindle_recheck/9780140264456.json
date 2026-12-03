@@ -1,0 +1,11 @@
+{
+  "kindle_asins": [
+    "B002VNFNY2"
+  ],
+  "print_isbns": [
+    "9780140244045",
+    "9780670874491",
+    "9780670863570"
+  ],
+  "evidence": "A search result shows an Amazon UK Kindle listing (B002VNFNY2, Penguin Press Science, ebook ISBN 9780141927053): https://www.amazon.co.uk/Origins-Virtue-Penguin-Press-Science-ebook/dp/B002VNFNY2 - but Amazon pages returned 503, so it was not opened and US availability is unconfirmed. It may be a UK/Commonwealth-only ebook: the US publisher page lists only the paperback (https://www.penguinrandomhouse.com/books/329797/the-origins-of-virtue-by-matt-ridley/); B00IT2NIJQ is the Audible audiobook and is excluded. Print ISBN dates conflict or are unclear across sources, so the order is approximate."
+}

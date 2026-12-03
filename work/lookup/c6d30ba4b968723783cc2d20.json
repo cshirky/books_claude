@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "The Nerves of Government: Models of Political Communication and Control",
+  "author": "Karl W. Deutsch",
+  "isbn13": "9780029072806",
+  "isbn_source_url": "https://openlibrary.org/works/OL4977364W/editions.json",
+  "kindle_asin": "",
+  "chapters": [
+    "Part I: The search for models of society and politics",
+    "Tools for thinking: the general nature of theory and models",
+    "Some classic models in the history of thought",
+    "Some recent models in the social sciences",
+    "The theory of games of von Neumann and Morgenstern",
+    "Part II: Cybernetics: new models in communication and control",
+    "A simple cybernetic model",
+    "Consciousness and will as patterns of communication flow",
+    "Political power and social transactions",
+    "Autonomy, integrity, and meaning",
+    "Part III: Communication models and political decision systems",
+    "Communication models and decision systems: some implications for research",
+    "Learning capacity and creativity in politics: the search for cohesion and values",
+    "Government as a process of steering: the concepts of feedback, goal, and purpose",
+    "Political self-awareness, autonomy, and sovereignty",
+    "The self-closure of political systems",
+    "The politics of power and the politics of growth"
+  ],
+  "chapters_source_url": "https://archive.org/metadata/nervesofgovernme0000deut_m6a8/metadata/description",
+  "chapters_complete": true,
+  "overview": "Deutsch surveys earlier models of society, from mechanism and organism to Weberian ideal types and game theory, then turns to cybernetics as a new way of thinking about politics. Government is treated as a process of steering through communication, feedback, memory, and learning, with power only one resource among others. The book considers how political systems maintain autonomy, how they fail through self-closure, and how a politics of growth and innovation differs from a politics of power.",
+  "notes": "The cover matches the 1963 Free Press of Glencoe / Collier-Macmillan edition. The ISBN was assigned retroactively; Open Library and Google Books tie it to June 1963, and Open Library lists it as hardcover. Chapters come from the catalog contents note for the 1966 printing (which has a new introduction); the 1963 contents were not checked directly, and front/back matter is not listed."
+}

@@ -1,0 +1,50 @@
+{
+  "photo": "PXL_20261129_002958482.jpg",
+  "books": [
+    {
+      "title": "Kaspar and Other Plays",
+      "subtitle": "",
+      "author": "Peter Handke",
+      "other_text": "Title confirmed by the book's owner. Cover shows only PETER HANDKE in vertical red letters and a strip of four photobooth portraits.",
+      "position": "row 1, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Modern French Theatre",
+      "subtitle": "The Avant-Garde, Dada, and Surrealism: An Anthology of Plays",
+      "author": "Michael Benedikt; George E. Wellwarth",
+      "other_text": "Edited and translated by Michael Benedikt and George E. Wellwarth; D 176; A Dutton Paperback; $4.95; In Canada, $5 (rest of price worn/cut off)",
+      "position": "row 1, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Structure of Scientific Revolutions",
+      "subtitle": "",
+      "author": "Thomas S. Kuhn",
+      "other_text": "Second Edition, Enlarged; \"A landmark in intellectual history.\" —Science; spine: Chicago",
+      "position": "row 1, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Schizo-Culture",
+      "subtitle": "",
+      "author": "",
+      "other_text": "Title confirmed by the book's owner. Partly hidden masthead at top, visible letters '...exte' ; $4.50; title lettering runs off both edges of the cover ('Schizo' and possibly more on the back); cover contributors: Kathy Acker, Lee Breuer, William Burroughs, John Cage, David Cooper, Gilles Deleuze, Douglas Dunn, Richard Foreman, Michel Foucault, John Giorno, Phil Glass, Christopher Knowles, Jean-François Lyotard, Ulrike Meinhof, Jack Smith, Robert Wilson, and more",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Inequality Machine",
+      "subtitle": "How College Divides Us",
+      "author": "Paul Tough",
+      "other_text": "Author of How Children Succeed; \"Indelible and extraordinary, a powerful reckoning with just how far we've allowed reality to drift from our ideals.\" — Tara Westover",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

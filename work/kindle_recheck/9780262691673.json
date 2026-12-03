@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780262193474"
+  ],
+  "evidence": "No Kindle edition (US or UK) found, but this is not conclusive: the Amazon page returned 503 and the MIT Press page 403, so neither was checked. Goodreads (https://www.goodreads.com/work/editions/314174-does-technology-drive-history-the-dilemma-of-technological-determinism) lists only paperback/hardcover editions; its B-ASINs (B00HQN2Y4E, B0085SKM34, B008BMLTL8, B01FGIJ31C, B0052DXCU0) are all labelled paperback, so they are excluded from kindle_asins, and the Penguin Random House page (https://www.penguinrandomhouse.com/books/isbn/9780262691673) showed only a paperback. A search summary reported an Open Library record with ISBN 9780585161075, format unverified (possibly a library e-book), so it is not listed as print; Bookshare's accessible copy and the Internet Archive scan are not evidence of a Kindle edition."
+}

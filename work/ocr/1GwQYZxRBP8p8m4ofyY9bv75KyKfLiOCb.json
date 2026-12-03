@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_022317361.jpg",
+  "books": [
+    {
+      "title": "Multi Entry 多次往返",
+      "subtitle": "The 装B Issue",
+      "author": "Christina Xu",
+      "other_text": "June 2016",
+      "position": "row 1, 1st from left",
+      "binding": "pamphlet",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Nerves of Government",
+      "subtitle": "Models of Political Communication and Control",
+      "author": "Karl W. Deutsch",
+      "other_text": "The Free Press of Glencoe; Collier-Macmillan Ltd., London; Professor of Political Science, Yale University (open to title page)",
+      "position": "row 1, 2nd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Cosmopolitan Communications",
+      "subtitle": "Cultural Diversity in a Globalized World",
+      "author": "Pippa Norris; Ronald Inglehart",
+      "other_text": "",
+      "position": "row 1, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Creation of the Media",
+      "subtitle": "Political Origins of Modern Communications",
+      "author": "Paul Starr",
+      "other_text": "Winner of the Pulitzer Prize",
+      "position": "row 1, 4th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Collective Resistance in China",
+      "subtitle": "Why Popular Protests Succeed or Fail",
+      "author": "Yongshun Cai",
+      "other_text": "Studies of the Walter H. Shorenstein Asia-Pacific Research Center",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Digital Origins of Dictatorship and Democracy",
+      "subtitle": "Information Technology and Political Islam",
+      "author": "Philip N. Howard",
+      "other_text": "",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Political Mind",
+      "subtitle": "Why You Can't Understand 21st-Century American Politics with an 18th-Century Brain",
+      "author": "George Lakoff",
+      "other_text": "Author of the New York Times bestseller Don't Think of an Elephant!",
+      "position": "row 2, 3rd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Myth of the Rational Voter",
+      "subtitle": "Why Democracies Choose Bad Policies",
+      "author": "Bryan Caplan",
+      "other_text": "",
+      "position": "row 2, 4th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    }
+  ]
+}

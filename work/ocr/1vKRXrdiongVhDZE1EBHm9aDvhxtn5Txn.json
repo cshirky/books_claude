@@ -1,0 +1,32 @@
+{
+  "photo": "PXL_20261128_020025854.jpg",
+  "books": [
+    {
+      "title": "In Gods We Trust",
+      "subtitle": "The Evolutionary Landscape of Religion",
+      "author": "Scott Atran",
+      "other_text": "Series: Evolution and Cognition",
+      "position": "row 1, 1st from left (upside down)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Generous Man",
+      "subtitle": "How Helping Others Is the Sexiest Thing You Can Do",
+      "author": "Tor Nørretranders",
+      "other_text": "Translated by Jonathan Sydenham",
+      "position": "row 1, 2nd from left (upside down)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Unweaving the Rainbow",
+      "subtitle": "Science, Delusion and the Appetite for Wonder",
+      "author": "Richard Dawkins",
+      "other_text": "Author of Climbing Mount Improbable and The Selfish Gene",
+      "position": "row 1, 3rd from left (upside down)",
+      "binding": "hardcover",
+      "legibility": "clear"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kindle_asins": [
+    "B0BMLWYVQR"
+  ],
+  "print_isbns": [
+    "9781844674428",
+    "9780860917007"
+  ],
+  "evidence": "A Kindle edition exists: Verso, B0BMLWYVQR (ebook ISBN 9781789600971), listed on Goodreads (https://www.goodreads.com/work/editions/1104500) and in search results for Amazon.com, .de and .com.au (https://www.amazon.com/Against-Method-Outline-Anarchistic-Knowledge-ebook/dp/B0BMLWYVQR). The Amazon.com listing suggests it is not UK-only, but direct Amazon fetches by ASIN returned 503 and no US price was seen, so current US purchasability is unconfirmed; the text appears to be the 4th edition with Hacking's introduction, not the 1993 3rd edition."
+}

@@ -1,0 +1,5 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [],
+  "evidence": "No Kindle edition found, US or UK: search summaries of Amazon.com and Amazon.co.uk show only the paperback (ISBN 9781905464722), while other Hickey titles (Air Guitar, Perfect Wave) show Kindle editions; the distributor page https://www.accartbooks.com/uk/book/pirates-and-farmers/ lists paperback only with no ebook mention. Not conclusive: direct fetches of the Amazon product page (https://www.amazon.com/Dave-Hickey-Pirates-Farmers-Essays/dp/190546472X) and Kindle Store search returned HTTP 503, and Google Books could not be fetched."
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Schizo-Culture: Semiotext(e), Vol. III, No. 2",
+    "isbn": "",
+    "pages": [
+      [
+        "B00QCLU664",
+        "[Schizo-Culture: The Event, The Book (Semiotext(e) Journal)] [Author: Lotringer, Sylvère] [February, 2014]",
+        "author ok",
+        [
+          "OTHER"
+        ],
+        "",
+        1150877,
+        "[Schizo-Culture: The Event, The Book (Semiotext(e) Journal)] [Author: Lotringer, Sylvère] [February, 2014]: Sylvère Lotr"
+      ],
+      [
+        "B01NAOJQO8",
+        "Schizo-Culture: The Event, The Book (Semiotext(E)) (Semiotext(E) Journal) by Sylv??re Lotringer (2014-02-18)",
+        "AUTHOR?",
+        [
+          "PAPERBACK"
+        ],
+        "",
+        1201433,
+        "Schizo-Culture: The Event, The Book (Semiotext(E)) (Semiotext(E) Journal) by Sylv??re Lotringer (2014-02-18): unknown au"
+      ],
+      [
+        "1584351241",
+        "Schizo-Culture, 2-vol. set: The Event, The Book (Semiotext(e) Journal)",
+        "author ok",
+        [
+          "PAPERBACK"
+        ],
+        "",
+        1516295,
+        "Schizo-Culture, 2-vol. set: The Event, The Book (Semiotext(e) Journal): Lotringer, Sylvere, Morris, David: 9781584351245"
+      ]
+    ],
+    "verdict": "N",
+    "evidence": "No Kindle or ebook edition (US, UK or elsewhere) turned up in searches of Amazon and publisher pages; only search results were reviewed, so absence is not proven. The two ASINs are NOT Kindle: they are print listings (B00QCLU664 on amazon.com, B01NAOJQO8 on amazon.fr) of the 2014 two-volume reissue, ISBN 9781584351245, which includes a facsimile of the 1978 issue (https://www.amazon.com/Schizo-Culture-Event-Book-Semiotext-Journal/dp/1584351241, https://mitpress.mit.edu/9781584351245/schizo-culture-2-vol-set/)."
+  },
+  {
+    "title": "Multi Entry 多次往返: The 装B Issue",
+    "isbn": "",
+    "pages": [],
+    "verdict": "N",
+    "evidence": "No Kindle listing (US or non-US) found in searches, including one limited to Amazon and Goodreads; absence is not conclusive. The work is a self-published zine from Xu's 2015 Kickstarter project; search results quote its introduction (https://medium.com/multi-entry/zhuang-b-to-be-a-poser-1080f8f327c4, page itself returned 403) as calling it a \"dead-tree zine\", and http://www.multientry.com/ links it only to Gumroad (https://gumroad.com/products/qbPUh/, not opened, so a digital download there is unchecked), with no ISBN seen."
+  },
+  {
+    "title": "You Don't Know Me, but…: Social Capital & Social Software",
+    "isbn": "9781843730101",
+    "pages": [
+      [
+        "1843730103",
+        "",
+        "AUTHOR?",
+        [],
+        "",
+        "404/empty",
+        ""
+      ]
+    ],
+    "verdict": "N",
+    "evidence": "No Kindle listing (US or UK) found in two searches: search summaries describe it as a 2003 Work Foundation (London) report cited as a PDF, and the only Davies Kindle titles surfaced were other books (https://scholar.google.com/citations?user=r6Hdv9oAAAAJ&hl=en ; https://www.amazon.com/william-davies/s?k=william+davies). This suggests there is no Kindle edition but does not confirm it: the Amazon product page returned 503, Open Library returned 404 for the ISBN, and Amazon UK was not checked directly."
+  },
+  {
+    "title": "Pirates and Farmers: Essays on Taste",
+    "isbn": "9781905464722",
+    "pages": [
+      [
+        "190546472X",
+        "Dave Hickey: Pirates and Farmers: Essays on Taste",
+        "author ok",
+        [
+          "PAPERBACK"
+        ],
+        "",
+        1318839,
+        "Dave Hickey: Pirates and Farmers: Essays on Taste: Hickey, Dave: 9781905464722: Amazon.com: Books"
+      ]
+    ],
+    "verdict": "N",
+    "evidence": "No Kindle edition found, US or UK: search summaries of Amazon.com and Amazon.co.uk show only the paperback (ISBN 9781905464722), while other Hickey titles (Air Guitar, Perfect Wave) show Kindle editions; the distributor page https://www.accartbooks.com/uk/book/pirates-and-farmers/ lists paperback only with no ebook mention. Not conclusive: direct fetches of the Amazon product page (https://www.amazon.com/Dave-Hickey-Pirates-Farmers-Essays/dp/190546472X) and Kindle Store search returned HTTP 503, and Google Books could not be fetched."
+  },
+  {
+    "title": "The Printing Press as an Agent of Change: Communications and Cultural Transformations in Early-Modern Europe",
+    "isbn": "9780521299558",
+    "pages": [
+      [
+        "0521299551",
+        "Printing Press Agent of Change",
+        "author ok",
+        [
+          "KINDLE",
+          "PAPERBACK"
+        ],
+        "",
+        1853412,
+        "Amazon.com: Printing Press Agent of Change: 9780521299558: Eisenstein, Elizabeth L.: Books"
+      ],
+      [
+        "B00E3UR5N8",
+        "The Printing Press as an Agent of Change",
+        "author ok",
+        [
+          "KINDLE",
+          "PAPERBACK"
+        ],
+        "",
+        1657310,
+        "Amazon.com: The Printing Press as an Agent of Change eBook : Eisenstein, Elizabeth L.: Kindle Store"
+      ]
+    ],
+    "verdict": "Y",
+    "evidence": "A Kindle edition exists and is not UK-only: search results show ASIN B00E3UR5N8 in Amazon's US, UK, Japan and Italy stores (https://www.amazon.com/Printing-Press-Agent-Change-ebook/dp/B00E3UR5N8), and Goodreads lists that ASIN as a Kindle Edition, 820 pages, ISBN 9781107388154 (https://www.goodreads.com/work/editions/277980-the-printing-press-as-an-agent-of-change-volumes-1-and-2-in-one?page=1). Amazon pages returned 503, so current US purchasability was not directly confirmed; B-prefixed ASINs seen for print listings and the Spanish translation (9786071604378) are omitted.",
+    "via": "B00E3UR5N8"
+  }
+]

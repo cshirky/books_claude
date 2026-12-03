@@ -1,0 +1,20 @@
+{
+  "found": true,
+  "title": "The Myth of the Rational Voter: Why Democracies Choose Bad Policies",
+  "author": "Bryan Caplan",
+  "isbn13": "9780691129426",
+  "isbn_source_url": "https://www.goodreads.com/work/editions/685181-the-myth-of-the-rational-voter-why-democracies-choose-bad-policies",
+  "kindle_asin": "B001GCUMSG",
+  "chapters": [
+    "Introduction: The Paradox of Democracy",
+    "Chapter 3: Evidence from the Survey of Americans and Economists on the Economy",
+    "Chapter 4: Classical Public Choice and the Failure of Rational Ignorance",
+    "Chapter 5: Rational Irrationality",
+    "Chapter 6: From Irrationality to Policy",
+    "Chapter 7: Irrationality and the Supply Side of Politics"
+  ],
+  "chapters_source_url": "https://bibliotecadigital.tse.jus.br/bitstreams/e3f1f76c-67c7-4c7b-a7f4-aed25dd39aec/download",
+  "chapters_complete": false,
+  "overview": "Caplan argues that poor economic policy in democracies stems mainly from voters' own misconceptions and biases rather than from special interests. The book identifies four recurring biases: underestimating the market, distrusting foreigners, undervaluing labor-saving, and pessimism about the economy's direction. Its chapters compare the economic views of the American public with those of economists, and go on to \"rational irrationality\" and how irrationality feeds into policy.",
+  "notes": "Chapters are partial: titles came from search-result summaries of a scanned copy (OCR reported as garbled; the source appears to be the paperback printing). I could not open the scan itself (403). Chapters 1, 2, 8 and any later sections are missing. ISBN is the 2007 Princeton hardcover, also listed on EconPapers; the cover gave no publisher or year. Kindle ASIN is the 2007 edition per Goodreads, not checked on Amazon; a revised 2011 Kindle edition is B007AIXLDI. I went over the suggested 10 tool calls (16 searches and fetches)."
+}

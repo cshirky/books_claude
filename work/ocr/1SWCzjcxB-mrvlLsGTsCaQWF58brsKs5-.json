@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_151518652.jpg",
+  "books": [
+    {
+      "title": "Death March",
+      "subtitle": "",
+      "author": "Edward Yourdon",
+      "other_text": "Second Edition; Yourdon Press; From the New York Times best-selling author; The #1 guide to identifying and surviving death marches... expanded and updated!",
+      "position": "row 1, 1st from left (photo rotated upright)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Software Runaways",
+      "subtitle": "Lessons Learned from Massive Software Project Failures",
+      "author": "Robert L. Glass",
+      "other_text": "",
+      "position": "row 1, 2nd from left (photo rotated upright)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Economics of Knowledge",
+      "subtitle": "",
+      "author": "Dominique Foray",
+      "other_text": "",
+      "position": "row 1, 3rd from left (photo rotated upright)",
+      "binding": "unclear",
+      "legibility": "clear"
+    },
+    {
+      "title": "Why We Do What We Do",
+      "subtitle": "Understanding Self-Motivation",
+      "author": "Edward L. Deci; Richard Flaste",
+      "other_text": "Edward L. Deci with Richard Flaste; Penguin logo; \"Edward L. Deci is one of the most incisive, insightful and important thinkers in psychology today.\" —Daniel Goleman, author of Emotional Intelligence",
+      "position": "row 1, 4th from left (photo rotated upright)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Wealth of Networks",
+      "subtitle": "How Social Production Transforms Markets and Freedom",
+      "author": "Yochai Benkler",
+      "other_text": "",
+      "position": "row 2, 1st from left (photo rotated upright)",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Theories of Human Nature",
+      "subtitle": "",
+      "author": "Peter Loptson",
+      "other_text": "Broadview Guides to Philosophy",
+      "position": "row 2, 2nd from left (photo rotated upright)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The printing press as an agent of change",
+      "subtitle": "",
+      "author": "Elizabeth L. Eisenstein",
+      "other_text": "Complete in one volume",
+      "position": "row 2, 3rd from left (photo rotated upright)",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Good Faith Collaboration",
+      "subtitle": "The Culture of Wikipedia",
+      "author": "Joseph Michael Reagle Jr.",
+      "other_text": "foreword by Lawrence Lessig",
+      "position": "row 2, 4th from left (photo rotated upright)",
+      "binding": "unclear",
+      "legibility": "clear"
+    }
+  ]
+}

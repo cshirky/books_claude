@@ -1,0 +1,26 @@
+{
+  "found": true,
+  "title": "Cultural Literacy: What Every American Needs to Know",
+  "author": "E.D. Hirsch, Jr.",
+  "isbn13": "9780394758435",
+  "isbn_source_url": "https://www.penguinrandomhouse.com/books/80408/cultural-literacy-by-ed-hirsch-jr",
+  "kindle_asin": "",
+  "chapters": [
+    "Acknowledgements",
+    "Preface to the Vintage Edition",
+    "Preface",
+    "Literacy and Cultural Literacy",
+    "The Discovery of the Schema",
+    "National Language and National Culture",
+    "American Diversity and Public Discourse",
+    "Cultural Literacy and the Schools",
+    "The Practical Outlook",
+    "Appendix: What Literate Americans Know",
+    "Notes",
+    "Index"
+  ],
+  "chapters_source_url": "https://daddygotcustody.com/cultural-literacy-book-summary/",
+  "chapters_complete": false,
+  "overview": "Hirsch argues that reading comprehension depends on background knowledge that writers and speakers take for granted, and that many American students lack it. The book draws on research into schemas and reading, and on the history of national languages and cultures, to make the case for shared knowledge in a pluralistic society. It criticizes the fragmented school curriculum and proposes reforms, with an appendix listing terms literate Americans should know.",
+  "notes": "ISBN is the 1988 Vintage paperback (272 pp.); the cover text supplied names no publisher, so the edition match is inferred. Front matter and the six chapters come from section headings on a reader's summary page, not a formal contents page. The appendix, notes and index come from a search-result summary of a Goodreads contents list (https://www.goodreads.com/book/show/768841 or /952632; which one is unclear), which I could not open; it gave the same six chapters. That composite is why chapters_complete is false. Google Books' partial contents confirms \"The Discovery of the Schema\", Notes and Index. No Kindle ASIN seen."
+}

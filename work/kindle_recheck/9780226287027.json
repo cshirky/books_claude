@@ -1,0 +1,9 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780586084847",
+    "9780226287010",
+    "9780002171786"
+  ],
+  "evidence": "No Kindle or other ebook edition, US or UK, turned up: searches showed only print Amazon listings (e.g. https://www.amazon.com/Plough-Sword-Book-Structure-History/dp/0226287025 and https://www.amazon.co.uk/Plough-Sword-Book-Ernest-Gellner/dp/0586084843), and the one B-ASIN seen, B01JXSN64G, is omitted because its title and Books category look like a print listing dated 1990-07-30. Absence is not confirmed: the direct Amazon fetch returned 503, the Goodreads search page came back empty, and the publisher page (https://www.press.uchicago.edu/ucp/books/book/isbn/9780226287027.html) mentioned no ebook but its expandable formats list was not readable; ISBNs are from Open Library search data (https://openlibrary.org/search.json?title=plough+sword+and+book&author=gellner), and their newest-first order is partly inferred."
+}

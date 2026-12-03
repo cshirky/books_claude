@@ -1,0 +1,10 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780007115501",
+    "9780007113828",
+    "9780613708500",
+    "9780060175863"
+  ],
+  "evidence": "No Kindle listing, US or UK, was found: searches surfaced only print and audio editions, and Barnes & Noble lists only the paperback (https://www.barnesandnoble.com/w/from-dawn-to-decadence-jacques-barzun/1117045440); however, the Amazon product page returned 503, so absence is not confirmed. B0043VNKVI and B01MCWSJQ1 appeared in search but look like print listings (first edition; Folio Society Vol. I), and a 2020 HarperCollins ISBN, 9780062990730 (https://openlibrary.org/isbn/9780062990730.json), has no stated format and could be print or ebook, so all three were left out."
+}

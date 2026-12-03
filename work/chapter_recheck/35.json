@@ -1,0 +1,22 @@
+{
+  "chapters": [
+    "Introduction: The Paradox of Democracy",
+    "Chapter 1: Beyond the Miracle of Aggregation",
+    "Chapter 2: Systematically Biased Beliefs about Economics",
+    "Chapter 3: Evidence from the Survey of Americans and Economists on the Economy",
+    "Chapter 4: Classical Public Choice and the Failure of Rational Ignorance",
+    "Chapter 5: Rational Irrationality",
+    "Chapter 6: From Irrationality to Policy",
+    "Chapter 7: Irrationality and the Supply Side of Politics",
+    "Chapter 8: \"Market Fundamentalism\" versus the Religion of Democracy",
+    "Conclusion: In Praise of the Study of Folly"
+  ],
+  "complete": true,
+  "how": "read on fetched page",
+  "edition": "Library of Congress catdir ECIP table of contents (control number 2006030855 in URL): pre-publication data, consistent with the 2007 Princeton hardcover. The page's ISBN was not checked.",
+  "sources": [
+    "http://catdir.loc.gov/catdir/toc/ecip071/2006030855.html"
+  ],
+  "missing": "",
+  "notes": "All titles come from one page, the LoC ECIP contents, as reported by the fetch tool; no second source was read for Chapters 1, 2, 8 and the Conclusion. The whole current list was re-read there and matches. Front and back matter on that page but left out: Acknowledgments, Notes, References, Index. ECIP data predates printing, so small wording changes are possible. A search summary says the paperback adds a preface to the paperback edition. The LoC URL was a guess: its loc.gov form redirected to catdir.loc.gov and I fetched that address; the page itself confirmed the title and author. De Gruyter (405), JSTOR (page failed to load), MAA (521), TSE scan (403) and Powell's (403) gave nothing; the Princeton paperback page has no contents list. A last fetch (cuni.cz) failed on a usage limit, so no further cross-check was made."
+}

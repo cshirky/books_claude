@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9781560257288"
+  ],
+  "evidence": "No Kindle or UK/non-US ebook listing was found; a search summary reported one Amazon.com listing as \"not available for Kindle\", but direct Amazon fetches (Kindle store search and product pages) returned 503, so absence is likely rather than confirmed. Listing B005SNMU4I (https://www.amazon.com/Generous-Man-Helping-Others-Sexiest/dp/B005SNMU4I) was described in search results as a 2006 Da Capo paperback, so that B-ASIN is excluded; the other print ISBN is from Open Library (https://openlibrary.org/search.json?q=generous+man+norretranders&fields=title,isbn,key,id_amazon,ebook_access) and https://www.amazon.ca/Generous-Man-Helping-Others-Sexiest/dp/1560257288."
+}

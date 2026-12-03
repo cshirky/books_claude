@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_023618664.MP.jpg",
+  "books": [
+    {
+      "title": "Bursts",
+      "subtitle": "The Hidden Pattern Behind Everything We Do",
+      "author": "Albert-László Barabási",
+      "other_text": "Author of Linked",
+      "position": "row 1, 1st from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Coming of the Book",
+      "subtitle": "The Impact of Printing, 1450–1800",
+      "author": "Lucien Febvre; Henri-Jean Martin",
+      "other_text": "Verso World History Series",
+      "position": "row 1, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Shock of the Old",
+      "subtitle": "Technology and Global History Since 1900",
+      "author": "David Edgerton",
+      "other_text": "\"A splendid corrective to all victims of technodazzle and neophilia. Marvelous stuff, and absolutely spot-on.\" —Simon Jenkins",
+      "position": "row 1, 3rd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Six Degrees",
+      "subtitle": "The Science of a Connected Age",
+      "author": "Duncan J. Watts",
+      "other_text": "Partly visible label at foot of spine",
+      "position": "row 1, 4th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Now I Know Who My Comrades Are",
+      "subtitle": "Voices from the Internet Underground",
+      "author": "Emily Parker",
+      "other_text": "\"A rigorously researched and reported account that reads like a thriller.\" —Mario Vargas Llosa, winner of the Nobel Prize in Literature",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Memes to Movements",
+      "subtitle": "How the World's Most Viral Media Is Changing Social Protest and Power",
+      "author": "An Xiao Mina",
+      "other_text": "",
+      "position": "row 2, 2nd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Survival of the Fitter",
+      "subtitle": "Lives of some African engineers",
+      "author": "John Powell",
+      "other_text": "",
+      "position": "row 2, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Spam",
+      "subtitle": "A Shadow History of the Internet",
+      "author": "Finn Brunton",
+      "other_text": "",
+      "position": "row 2, 4th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    }
+  ]
+}

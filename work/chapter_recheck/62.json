@@ -1,0 +1,27 @@
+{
+  "chapters": [
+    "An Original Discipline",
+    "Macro- and Microeconomic References: Continuity and Breaks",
+    "Production of Knowledge",
+    "Reproduction of Knowledge",
+    "Knowledge Spillovers",
+    "Knowledge as a Public Good",
+    "Intellectual Property Rights in the Knowledge Economy",
+    "Knowledge Openness and Economic Incentives",
+    "On the Uneven Development of Knowledge across Sectors",
+    "A New Organizational Capability: Knowledge Management",
+    "The Public Dimension of the Knowledge Economy"
+  ],
+  "complete": true,
+  "how": "read on fetched page",
+  "edition": "MIT Press paperback, ISBN 9780262562232 (2006). RePEc lists it as edition 1, December 2006, and books.com.tw gives 275 pp. The book is a revised and expanded English version of L'économie de la connaissance (La Découverte, 2000).",
+  "sources": [
+    "https://www.eyrolles.com/Loisirs/Livre/the-economics-of-knowledge-9780262562232",
+    "https://tind.wipo.int/record/24803",
+    "https://libcat.library.tamu.edu/Record/in00004601590/Description",
+    "https://ideas.repec.org/b/mtp/titles/0262562235.html",
+    "https://www.books.com.tw/products/F010838738"
+  ],
+  "missing": "Unnumbered front matter (any preface or introduction) is unchecked. So are the exact back matter headings. A search summary mentions bibliographical references on pp. 255-270 and an index, but I did not read these as headings on any page.",
+  "notes": "I read all 11 chapter titles on the Eyrolles 'Sommaire' for this ISBN, which needed a second fetch at offset 100000. They match the current list in order. One wording difference: Eyrolles gives the last chapter as 'The Public Dimension of the Knowledge Economy', while the earlier list and catalog-record summaries (WIPO/TAMU, search-summary only) give '...Knowledge-Based Economy'. I could not settle which is right. Search summaries of catalog records disagreed on whether the knowledge-management chapter is number 10 or 11, but the Eyrolles list has 11 chapters with that one 10th. MIT Direct, WIPO, TAMU and USI catalog pages all returned 403. The LoC catdir URL I guessed returned 404."
+}

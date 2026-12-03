@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780262062398"
+  ],
+  "evidence": "No Kindle listing (US or UK) was found, only paperback results in search (https://www.amazon.com/Economics-Knowledge-MIT-Press/dp/0262562235, https://www.amazon.co.uk/Economics-Knowledge-MIT-Press/dp/0262562235), but Amazon and MIT Press pages blocked direct fetches (503/403), so absence is not confirmed. Search results report a non-Amazon MIT Press ebook (e-ISBN 9780262272926, https://direct.mit.edu/books/book/2519/The-Economics-of-Knowledge); B00KDI075C on Amazon.fr was excluded because search results describe it as a paperback of the French L'économie de la connaissance. Hardcover ISBN is from https://www.abebooks.com/9780262062398/Economics-Knowledge-Foray-Dominique-0262062399/plp."
+}

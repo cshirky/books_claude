@@ -1,0 +1,9 @@
+{
+  "kindle_asins": [
+    "B00E3UR5N8"
+  ],
+  "print_isbns": [
+    "9780521220446"
+  ],
+  "evidence": "A Kindle edition exists and is not UK-only: search results show ASIN B00E3UR5N8 in Amazon's US, UK, Japan and Italy stores (https://www.amazon.com/Printing-Press-Agent-Change-ebook/dp/B00E3UR5N8), and Goodreads lists that ASIN as a Kindle Edition, 820 pages, ISBN 9781107388154 (https://www.goodreads.com/work/editions/277980-the-printing-press-as-an-agent-of-change-volumes-1-and-2-in-one?page=1). Amazon pages returned 503, so current US purchasability was not directly confirmed; B-prefixed ASINs seen for print listings and the Spanish translation (9786071604378) are omitted."
+}

@@ -1,0 +1,7 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780465081943"
+  ],
+  "evidence": "No Kindle listing was found, US or UK, and Hachette's page (https://www.hachettebookgroup.com/titles/paul-starr/the-creation-of-the-media/9780465081943/) offers only a trade paperback, but this is not conclusive because the Amazon product page fetch failed (503) and a search summary said getAbstract (https://www.getabstract.com/en/summary/the-creation-of-the-media/4096) shows an Amazon Kindle option, which I did not open and which may refer to its summary rather than the book. The B-prefixed Amazon ASINs seen in search results (B01FJ15X38, B00E324GR4, B008ISXGP2) appear to be duplicate listings of the 2005 print edition, so they are omitted from kindle_asins."
+}

@@ -1,0 +1,140 @@
+{
+  "photo": "PXL_20261128_013202809.jpg",
+  "books": [
+    {
+      "title": "The Origins of Virtue",
+      "subtitle": "Human Instincts and the Evolution of Cooperation",
+      "author": "Matt Ridley",
+      "other_text": "Penguin logo; author of The Red Queen; One of the Best Books of the Year -Los Angeles Times; blurb by James Q. Wilson, The Wall Street Journal",
+      "position": "row 1, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Freedom Evolves",
+      "subtitle": "",
+      "author": "Daniel C. Dennett",
+      "other_text": "Penguin logo; blurbs: 'Powerful and ingenious' John Gray, Independent; 'Brilliant' Matt Ridley, Daily Telegraph; 'Exhilarating ... crucially important' John Cornwell, Sunday Times",
+      "position": "row 1, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Levels of Selection in Evolution",
+      "subtitle": "",
+      "author": "Laurent Keller",
+      "other_text": "Laurent Keller, editor; Monographs in Behavior and Ecology",
+      "position": "row 1, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Evolution",
+      "subtitle": "",
+      "author": "Mark Ridley",
+      "other_text": "Edited by Mark Ridley; Oxford Readers; 'one of the most widely read of all evolutionary biologists' Steve Jones, author of The Language of the Genes",
+      "position": "row 1, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Language of God",
+      "subtitle": "A Scientist Presents Evidence for Belief",
+      "author": "Francis S. Collins",
+      "other_text": "",
+      "position": "row 1, 5th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Philosophy of Biology",
+      "subtitle": "",
+      "author": "Michael Ruse",
+      "other_text": "Edited by Michael Ruse; contributors listed: Aristotle, John Beatty, Arthur L. Caplan, Charles Darwin, Richard Dawkins, Antony Flew, Stephen J. Gould, J. B. S. Haldane, David L. Hull, Thomas Henry Huxley, John L. Mackie, Francisco J. Ayala, Ernst Mayr, William Paley, Jeremy Rifkin, Stephen P. Stich, William Graham Sumner, George C. Williams, Edward O. Wilson and others",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Darwin's Cathedral",
+      "subtitle": "Evolution, Religion, and the Nature of Society",
+      "author": "David Sloan Wilson",
+      "other_text": "",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Why Would Anyone Believe in God?",
+      "subtitle": "",
+      "author": "Justin L. Barrett",
+      "other_text": "",
+      "position": "row 2, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The End of Faith",
+      "subtitle": "Religion, Terror, and the Future of Reason",
+      "author": "Sam Harris",
+      "other_text": "The New York Times Bestseller; With a New Afterword; blurb by Natalie Angier, New York Times Book Review",
+      "position": "row 2, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Religion Explained",
+      "subtitle": "The Evolutionary Origins of Religious Thought",
+      "author": "Pascal Boyer",
+      "other_text": "\"An excellent book in the spirit of the French Enlightenment.\" -E. O. Wilson, author of Consilience",
+      "position": "row 2, 5th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The God Delusion",
+      "subtitle": "",
+      "author": "Richard Dawkins",
+      "other_text": "",
+      "position": "row 3, 1st from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Minds and Gods",
+      "subtitle": "The Cognitive Foundations of Religion",
+      "author": "Todd Tremlin",
+      "other_text": "Foreword by E. Thomas Lawson",
+      "position": "row 3, 2nd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Breaking the Spell",
+      "subtitle": "Religion as a Natural Phenomenon",
+      "author": "Daniel C. Dennett",
+      "other_text": "Author of Darwin's Dangerous Idea",
+      "position": "row 3, 3rd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Six Impossible Things Before Breakfast",
+      "subtitle": "The Evolutionary Origins of Belief",
+      "author": "Lewis Wolpert",
+      "other_text": "",
+      "position": "row 3, 4th from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Religion Is Not About God",
+      "subtitle": "How Spiritual Traditions Nurture Our Biological Nature and What to Expect When They Fail",
+      "author": "Loyal Rue",
+      "other_text": "",
+      "position": "row 3, 5th from left",
+      "binding": "unclear",
+      "legibility": "clear"
+    }
+  ]
+}

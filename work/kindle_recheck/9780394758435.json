@@ -1,0 +1,9 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780867534207",
+    "9780606012843",
+    "9780395430958"
+  ],
+  "evidence": "No Kindle or ebook edition (US or UK/non-US) was found: Goodreads' 29-edition list (https://www.goodreads.com/work/editions/754903-cultural-literacy) has only print and audio, and the B-prefixed ASINs seen there (e.g. B0013Y3PPE, B000J0D6RU, B08Y29YZC3 Audible) are print or audio listings, so none are returned as Kindle ASINs. This is not conclusive, because the Amazon pages returned 503, and the Penguin Random House and B&N pages could not be loaded, so absence was not confirmed at the store. The list also mixes in some listings for the separate Dictionary of Cultural Literacy."
+}

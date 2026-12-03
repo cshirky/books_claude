@@ -1,0 +1,14 @@
+{
+  "photo": "PXL_20261129_001910938.jpg",
+  "books": [
+    {
+      "title": "Does Technology Drive History?",
+      "subtitle": "The Dilemma of Technological Determinism",
+      "author": "Merritt Roe Smith; Leo Marx",
+      "other_text": "edited by Merritt Roe Smith and Leo Marx",
+      "position": "row 1, only book",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

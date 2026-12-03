@@ -1,0 +1,19 @@
+{
+  "chapters": [
+    "Introduction",
+    "What Is Life?",
+    "Aristotle, The Generation of Animals"
+  ],
+  "complete": false,
+  "how": "read on fetched page",
+  "edition": "Prometheus Books, Amherst NY, 1998 paperback, ix + 370 pp., ISBN 1573921858 / 9781573921855 (Google Books and Internet Archive records).",
+  "sources": [
+    "https://books.google.com/books?vid=ISBN9781573921855",
+    "https://books.google.com/books/about/Philosophy_of_Biology.html?id=4tfaAAAAMAAJ",
+    "https://books.google.com/books?vid=ISBN9780024044921",
+    "https://archive.org/details/philosophyofbiol0000unse_a1i7",
+    "https://www.downtownbrown.com/pages/books/307174/michael-ruse/philosophy-of-biology?soldItem=true"
+  ],
+  "missing": "Nearly everything. Google Books says 32 other sections are not shown: the remaining essays and any part headings.",
+  "notes": "All three current titles were re-read on Google Books: Introduction p. 1, \"WHAT IS LIFE?\" p. 3, \"ARISTOTLE The Generation of Animals\" p. 28. \"What Is Life?\" is listed without an author, so it may be a part heading; capitals normalized here. The ISBN is definitely the 1998 Prometheus edition. Google's 1989 edition listing (Prentice Hall/Macmillan, 9780024044921, 366 pp.) starts on the same pages with the same titles and says 33 other sections are hidden, so the two editions look closely related, but their visible contents do not tell them apart. The contributors cannot be checked from these fragments.\n\nLeads, not added to the chapters: (1) A search summary, which did not name its source clearly, says a reference list cites David Hull, \"The Ontological Status of Species as Evolutionary Units\", in this book, pp. 146-155. I did not read that reference list. (2) The Downtown Brown listing says the 1998 book has three Gould essays plus essays by Mayr, E. O. Wilson and Haldane, with no titles.\n\nNot used: the 2007 second edition (9781591025276), which has different contents, and the 1998 Oxford anthology edited by Hull and Ruse. The Internet Archive has the 1998 scan (philosophyofbiol0000unse_a1i7), but it is access-restricted, so I did not open its text. Borrowing it there would settle the contents. Amazon US and DE returned 503; Google Books then sent a follow-up request to its block page, and I stopped using it. The LoC catalogue and WorldCat were not checked."
+}

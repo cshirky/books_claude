@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_151949741.MP.jpg",
+  "books": [
+    {
+      "title": "The Exploit",
+      "subtitle": "A Theory of Networks",
+      "author": "Alexander R. Galloway; Eugene Thacker",
+      "other_text": "",
+      "position": "row 1, left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Always Already New",
+      "subtitle": "Media, History, and the Data of Culture",
+      "author": "Lisa Gitelman",
+      "other_text": "",
+      "position": "row 1, right",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Victorian Internet",
+      "subtitle": "The Remarkable Story of the Telegraph and the Nineteenth Century's On-line Pioneers",
+      "author": "Tom Standage",
+      "other_text": "\"A fascinating walk through a pivotal period in human history.\" —USA Today",
+      "position": "row 2, left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Why We Cooperate",
+      "subtitle": "",
+      "author": "Michael Tomasello",
+      "other_text": "Boston Review; with Carol Dweck, Joan Silk, Brian Skyrms, and Elizabeth Spelke",
+      "position": "row 2, right",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "When Information Came of Age",
+      "subtitle": "Technologies of Knowledge in the Age of Reason and Revolution, 1700–1850",
+      "author": "Daniel R. Headrick",
+      "other_text": "",
+      "position": "row 3, left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "New Media, 1740-1915",
+      "subtitle": "",
+      "author": "Lisa Gitelman; Geoffrey B. Pingree",
+      "other_text": "edited by Lisa Gitelman and Geoffrey B. Pingree",
+      "position": "row 3, right",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "A Social History of the Media",
+      "subtitle": "From Gutenberg to the Internet",
+      "author": "Asa Briggs; Peter Burke",
+      "other_text": "Third Edition",
+      "position": "row 4, left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Plough, Sword and Book",
+      "subtitle": "The Structure of Human History",
+      "author": "Ernest Gellner",
+      "other_text": "",
+      "position": "row 4, right",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

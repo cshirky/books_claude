@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_022543224.MP.jpg",
+  "books": [
+    {
+      "title": "Technologies of Freedom",
+      "subtitle": "On free speech in an electronic age",
+      "author": "Ithiel de Sola Pool",
+      "other_text": "",
+      "position": "row 1, 1st from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "After the Ivory Tower Falls",
+      "subtitle": "How College Broke the American Dream and Blew Up Our Politics—and How to Fix It",
+      "author": "Will Bunch",
+      "other_text": "",
+      "position": "row 1, 2nd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "The Origins of Political Order",
+      "subtitle": "From Prehuman Times to the French Revolution",
+      "author": "Francis Fukuyama",
+      "other_text": "Author of The End of History and the Last Man",
+      "position": "row 1, 3rd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Deciding What's News",
+      "subtitle": "A Study of CBS Evening News, NBC Nightly News, Newsweek and Time",
+      "author": "Herbert J. Gans",
+      "other_text": "",
+      "position": "row 1, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Post-Broadcast Democracy",
+      "subtitle": "How Media Choice Increases Inequality in Political Involvement and Polarizes Elections",
+      "author": "Markus Prior",
+      "other_text": "Cambridge Studies in Public Opinion and Political Psychology",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Handbook of Self-Determination Research",
+      "subtitle": "",
+      "author": "Edward L. Deci; Richard M. Ryan",
+      "other_text": "Edited by Edward L. Deci and Richard M. Ryan",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Connected",
+      "subtitle": "The Surprising Power of Our Social Networks and How They Shape Our Lives",
+      "author": "Nicholas A. Christakis; James H. Fowler",
+      "other_text": "Nicholas A. Christakis, MD, PhD, and James H. Fowler, PhD; LB logo; Coming in September 2009",
+      "position": "row 2, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Where Wizards Stay Up Late",
+      "subtitle": "The Origins of the Internet",
+      "author": "Katie Hafner; Matthew Lyon",
+      "other_text": "The National Bestseller; blurb (partly blurred) from the New York Times Book Review",
+      "position": "row 2, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

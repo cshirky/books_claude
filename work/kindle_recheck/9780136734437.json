@@ -1,0 +1,5 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [],
+  "evidence": "No Kindle edition found, US or UK/non-US: searches surfaced only the print paperback, and the publisher's page says it is out of print with no eBook listed (https://www.informit.com/store/software-runaways-monumental-software-disasters-9780136734437). Not confirmed on Amazon itself: the amazon.com, .com.au and .de product pages all returned HTTP 503, so a Kindle listing cannot be fully ruled out."
+}

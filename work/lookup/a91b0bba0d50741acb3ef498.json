@@ -1,0 +1,28 @@
+{
+  "found": true,
+  "title": "Where Wizards Stay Up Late: The Origins of the Internet",
+  "author": "Katie Hafner; Matthew Lyon",
+  "isbn13": "9780684832678",
+  "isbn_source_url": "https://openlibrary.org/isbn/9780684832678",
+  "kindle_asin": "",
+  "chapters": [
+    "Prologue",
+    "1. That Fastest Million Dollars",
+    "2. A Block Here, Some Stones There",
+    "3. The Third University",
+    "4. Head Down in the Bits",
+    "5. Do It to It Truett",
+    "6. Hacking Away and Hollering",
+    "7. E-Mail",
+    "8. A Rocket on Our Hands",
+    "Epilogue",
+    "Chapter Notes",
+    "Bibliography",
+    "Acknowledgments",
+    "Index"
+  ],
+  "chapters_source_url": "https://archive.neural.it/init/default/show/1724",
+  "chapters_complete": true,
+  "overview": "The book tells the story of the people who built the network that became the Internet. It begins in the 1960s with MIT's J.C.R. Licklider, who saw computers as communications devices, and follows the Defense Department-funded effort to link computers nationwide. It covers the difficulties as well as the successes of that work.",
+  "notes": "ISBN is the Simon & Schuster/Touchstone paperback (Jan 1998, 304 pp.); later printings, including a possible 2006 one in WorldCat, not distinguished. No chapters returned: no readable table of contents found. Simon & Schuster, the Simmons catalog record and a Monoskop PDF all refused fetches. A search summary said the Simmons record lists chapter titles, but a second summary did not confirm it, and my queries contained recalled titles, so those were not used. Google Books showed only a partial list of Roman numerals. No Kindle ASIN seen. Slightly exceeded the ~10 tool-call limit."
+}

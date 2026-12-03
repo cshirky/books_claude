@@ -1,0 +1,77 @@
+{
+  "photo": "PXL_20261201_023758495.MP.jpg",
+  "books": [
+    {
+      "title": "Group Genius",
+      "subtitle": "The Creative Power of Collaboration",
+      "author": "Keith Sawyer",
+      "other_text": "\"A fascinating account of human experience at its best.\" —Mihaly Csikszentmihalyi, author of Flow; Author of Explaining Creativity",
+      "position": "row 1, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Distinction",
+      "subtitle": "A Social Critique of the Judgement of Taste",
+      "author": "Pierre Bourdieu",
+      "other_text": "Translated by Richard Nice",
+      "position": "row 1, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "In the Blink of an Eye",
+      "subtitle": "A Perspective on Film Editing",
+      "author": "Walter Murch",
+      "other_text": "2nd Edition; cover quote by Francis Coppola",
+      "position": "row 1, 3rd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Seeing Like a State",
+      "subtitle": "How Certain Schemes to Improve the Human Condition Have Failed",
+      "author": "James C. Scott",
+      "other_text": "",
+      "position": "row 1, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "You Don't Know Me, but…",
+      "subtitle": "Social Capital & Social Software",
+      "author": "William Davies",
+      "other_text": "iSociety; small text at upper right appears to read \"iSociety/May03\" (blurred)",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Against Method",
+      "subtitle": "",
+      "author": "Paul Feyerabend",
+      "other_text": "Third Edition; cover art captioned \"Parade Amoureuse\"",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Why Humans Cooperate",
+      "subtitle": "A Cultural and Evolutionary Explanation",
+      "author": "Natalie Henrich; Joseph Henrich",
+      "other_text": "",
+      "position": "row 2, 3rd from left",
+      "binding": "hardcover",
+      "legibility": "clear"
+    },
+    {
+      "title": "Pirates and Farmers",
+      "subtitle": "",
+      "author": "Dave Hickey",
+      "other_text": "Ridinghouse",
+      "position": "row 2, 4th from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

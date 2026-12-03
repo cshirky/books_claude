@@ -1,0 +1,10 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9781844676347",
+    "9781859841082",
+    "9780860917977",
+    "9780902308176"
+  ],
+  "evidence": "Inconclusive, leaning no English Kindle edition (US or UK): searches surfaced only print listings (e.g. https://www.amazon.com/Coming-Book-Printing-1450-1800-History/dp/1844676331), and a search summary reported a Kindle option only for the French original L'Apparition du livre (2013) at https://www.amazon.com/World-History-Lucien-Febvre/s?rh=n%3A5035%2Cp_27%3ALucien%2BFebvre or a similar Amazon results page, with no ASIN seen. Amazon's Kindle search and product page (503) and Verso's page (429) could not be loaded, so absence is unverified and territory limits are unknown; print ISBNs came from Open Library and search results (9781844676347 only from a search result)."
+}

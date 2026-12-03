@@ -1,0 +1,23 @@
+{
+  "found": true,
+  "title": "Spam: A Shadow History of the Internet",
+  "author": "Finn Brunton",
+  "isbn13": "9780262018876",
+  "isbn_source_url": "https://www.schweitzer-online.de/en/buch/Brunton/Spam/9780262018876/A1375593/",
+  "kindle_asin": "",
+  "chapters": [
+    "Acknowledgments",
+    "Introduction: The Shadow History Of The Internet",
+    "1 Ready For Next Message: 1971-1994",
+    "2 Make Money Fast: 1995-2003",
+    "3 The Victim Cloud: 2003-2010",
+    "Conclusion",
+    "Notes",
+    "Bibliography",
+    "Index"
+  ],
+  "chapters_source_url": "https://archive.neural.it/init/default/show/2002",
+  "chapters_complete": true,
+  "overview": "Brunton traces spam from pranks on early computer networks to a global criminal infrastructure, treating it as a shadow history of the Internet itself. The account moves through three epochs: noncommercial networks up to the mid-1990s, the dot-com years of spam entrepreneurs and early regulation, and the contest between spam and anti-spam algorithms after 2003. Throughout, it examines how online communities develop their own forms of governance in response to spam.",
+  "notes": "MIT Press hardcover, 29 March 2013 (Infrastructures series). Chapters were read in search-result extracts (MIT Press/DOI listing, with a library record), as direct fetches of publisher pages were blocked; Google Books independently matches the three dated chapters and Conclusion. Only chapter-level titles are given: the book also has section headings within chapters (a B&N listing reportedly shows them, e.g. \"Prelude: The Global Spam Machine\"), which could not be read in full. Front and back matter omitted. No Kindle ASIN seen."
+}

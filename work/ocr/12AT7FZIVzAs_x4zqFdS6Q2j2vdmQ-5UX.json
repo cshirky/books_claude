@@ -1,0 +1,41 @@
+{
+  "photo": "PXL_20261129_002001236.jpg",
+  "books": [
+    {
+      "title": "From Dawn to Decadence",
+      "subtitle": "1500 to the Present: 500 Years of Western Cultural Life",
+      "author": "Jacques Barzun",
+      "other_text": "New York Times Bestseller; National Book Award Finalist; \"Will go down in history as one of the great one-man shows of Western letters.\" —David Gates, Newsweek",
+      "position": "row 1, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Modern China",
+      "subtitle": "A Very Short Introduction",
+      "author": "Rana Mitter",
+      "other_text": "Oxford",
+      "position": "row 1, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "\"Whatever It Is, I'm Against It\"",
+      "subtitle": "Resistance to Change in Higher Education",
+      "author": "Brian Rosenberg",
+      "other_text": "\"A deeply thoughtful, often funny, more often startling, and utterly compelling examination of American higher education in the twenty-first century.\" —Tim O'Brien",
+      "position": "row 2, 1st from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    },
+    {
+      "title": "Cultural Literacy",
+      "subtitle": "What Every American Needs to Know",
+      "author": "E.D. Hirsch, Jr.",
+      "other_text": "National Bestseller; Featuring the Thinking American's List",
+      "position": "row 2, 2nd from left",
+      "binding": "paperback",
+      "legibility": "clear"
+    }
+  ]
+}

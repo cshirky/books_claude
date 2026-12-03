@@ -1,0 +1,27 @@
+{
+  "found": true,
+  "title": "Death March",
+  "author": "Edward Yourdon",
+  "isbn13": "9780131436350",
+  "isbn_source_url": "https://www.informit.com/store/death-march-9780131436350",
+  "kindle_asin": "",
+  "chapters": [
+    "Preface",
+    "1. Introduction",
+    "2. Politics",
+    "3. Negotiations",
+    "4. People in Death March Projects",
+    "5. Death March Processes",
+    "6. The Dynamics of Processes",
+    "7. Critical-Chain Scheduling and the Theory of Constraints",
+    "8. Time Management",
+    "9. Managing and Controlling Progress",
+    "10. Death March Tools and Technology",
+    "11. Simulators and \"War Games\"",
+    "Index"
+  ],
+  "chapters_source_url": "https://www.informit.com/store/death-march-9780131436350",
+  "chapters_complete": true,
+  "overview": "Yourdon examines software projects whose schedules, budgets or staffing are so constrained that teams feel they can succeed only through punishing overwork. The book asks why organizations create such projects and why people join them, then covers the politics, negotiation, staffing and processes needed to survive them. Triage, \"good-enough\" software, agile methods, critical-chain scheduling, time management, progress control, tools and simulation all receive attention, with expanded material in this second edition.",
+  "notes": "Second edition, Prentice Hall/Pearson (Yourdon Press Series), released Nov 2003, copyright 2004. The ISBN source lists the format only as \"Book\", so paperback binding was not confirmed. No Kindle ASIN found."
+}

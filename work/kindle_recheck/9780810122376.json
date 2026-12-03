@@ -1,0 +1,9 @@
+{
+  "kindle_asins": [],
+  "print_isbns": [
+    "9780394743547",
+    "9780094633902",
+    "9780394503592"
+  ],
+  "evidence": "No Kindle or other retail ebook (US or UK) was found: the publisher page (https://nupress.northwestern.edu/9780810122376/deciding-whats-news/) lists only the paperback, and a search summary of the Amazon author page (https://www.amazon.com/Herbert-J.-Gans/e/B001IQWL0M) reported it as paperback only, with Kindle editions for other Gans titles. Direct Amazon fetches returned 503, so absence was not confirmed on Amazon itself; other print ISBNs come from Open Library search data (https://openlibrary.org/search.json?q=deciding+what%27s+news+gans), where 9780094633902 sits under a separate same-title record, and its date and the newest-first position are not verified."
+}

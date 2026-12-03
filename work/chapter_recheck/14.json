@@ -1,0 +1,36 @@
+{
+  "chapters": [
+    "Preface",
+    "Part I: Opening Pandora's Box",
+    "1. Breaking Which Spell?",
+    "2. Some Questions About Science",
+    "3. Why Good Things Happen",
+    "Part II: The Evolution of Religion",
+    "4. The Roots of Religion",
+    "5. Religion, the Early Days",
+    "6. The Evolution of Stewardship",
+    "7. The Invention of Team Spirit",
+    "8. Belief in Belief",
+    "Part III: Religion Today",
+    "9. Toward a Buyer's Guide to Religions",
+    "10. Morality and Religion",
+    "11. Now What Do We Do?",
+    "Appendixes",
+    "Appendix A. The New Replicators",
+    "Appendix B. Some More Questions About Science",
+    "Appendix C. The Bellboy and the Lady Named Tuck",
+    "Appendix D. Kim Philby as a Real Case of Indeterminacy of Radical Interpretation",
+    "Notes",
+    "Bibliography",
+    "Index"
+  ],
+  "complete": true,
+  "how": "read on fetched page",
+  "edition": "Penguin Books paperback reprint, 2007-02-06 (ISBN 9780143038337), cross-checked with the Penguin Random House Higher Education page for ISBN 9781101218860 (other-ISBN Penguin edition; format not read). Neither is the 2006 Viking hardcover 9780670034727.",
+  "sources": [
+    "https://penguinrandomhousehighereducation.com/book/?isbn=9781101218860",
+    "https://campusstore.miamioh.edu/breaking-spell-religion-natural-phenomenon/bk/9780143038337"
+  ],
+  "missing": "",
+  "notes": "Both pages were read through the fetch tool's model, which first summarized and then, when asked, listed the headings. They agree on every part, chapter and appendix title except: the PRH page has the typo 'Quesions' in ch. 2 (bookstore 'Questions' used) and 'The New Replicators?' with a question mark in App. A (bookstore and the current list have none; unresolved against the printed book). The bookstore page is reported to list headings without numbers; chapter numbers and letters A-D are from the PRH page as extracted. The 'Appendix' label is ours; pages show the group heading 'Appendixes'. All titles in the current list were re-read; part headings and front/back matter are new. Subsections omitted. Viking hardcover contents not seen directly. Failed: LoC catdir guess URL (404), penguinrandomhouse.com guess URL (404), Marmot (403), narod.ru (DNS); B&N page had no TOC."
+}
